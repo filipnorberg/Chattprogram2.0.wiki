@@ -14,7 +14,7 @@ Syftet med projektet var att skapa ett chattprogram med en server och en klient 
 Denna klass kontrollerar det grafiska gränssnittet och bestämmer vad de olika delarna i gränssnittet har för uppgift. Gränssnittet består av en chatterminal, en meddelanderuta med send-knapp, två textrutor för ip och port, två knappar för HOST server och CONNECT till server samt en ruta för att visa vilket namn man har valt.
 
 ### Controller.java
-Den här klassen kör programmet. Klassen importerar gränssnittet och dess funktioner. I denna klass skapas den variabel som skriver ut användarens namn i gränssnittet.
+Den här klassen kör programmet. Klassen importerar gränssnittet och dess funktioner. I denna klass skapas också den variabel som skriver ut användarens namn i gränssnittet.
 
 ### Server.java
 Den här klassen kontrollerar servern. Klassen är oanvänd eftersom att jag inte lyckades integrerar en connection i gränssnittet.
@@ -25,14 +25,13 @@ Den här klassen kontrollerar klienten. Den är tom eftersom att jag aldrig gjor
 
 ## Positiva erfarenheter
 
-Här beskriver du vad som har gått bra i ditt projekt och analyserar varför. Hur ska du upprepa framgångarna.
+Jag har genom detta projekt lärt mig mer om hur javaswing-GUI fungerar. Jag har även lärt mig mer om actionlisteners och vad de har för syntax. Jag är mest nöjd med hur jag lyckades fixa en textterminal där den text man skriver dyker upp. Om jag behåller de kunskaper jag lärt mig med detta projekt kan jag fokusera på andra delar i nästa projekt.
 
 
 ## Negativa erfarenheter
-Här beskriver du det som du anser har gått mindre bra med ditt projekt och analyserar hur du kan undvika detta i framtida projekt.
+Jag lyckades inte uppfylla projektets syfte. Jag trodde att det skulle vara lätt att göra om connection-programmet med en GUI men det var svårare än vad jag väntat. Jag lyckades inte skapa någon server/klient-koppling eller få in det i min GUI. Den databaskoppling för användare/lösenord som jag senare planerade att inkludera hann jag inte skapa. Nästa gång borde jag fundera mer på vad jag är bra på och vad som skulle vara lämpligt att försöka sig på.
 
 
 ## Sammanfattning
 
-Här redovisar du dina slutsatser, erfarenheter och lärdomar. Reflektera över din produkt och dess/dina utvecklingsmöjligheter.
-Vad kan vidareutvecklas och finns det utrymme att bygga vidare på projektet.
+Jag har skapat en GUI där man kan skriva text och få det att dyka upp i en textruta med sitt namn framför. Jag hade velat få med en databaskoppling och framförallt lyckas med att inkludera en connection.
