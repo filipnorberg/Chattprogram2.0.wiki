@@ -29,7 +29,7 @@ Jag har genom detta projekt lärt mig mer om hur javaswing-GUI fungerar. Jag har
 
 
 ## Negativa erfarenheter
-Jag lyckades inte uppfylla projektets syfte. Jag trodde att det skulle vara lätt att göra om connection-programmet med en GUI men det var svårare än vad jag väntat. Jag lyckades inte skapa någon server/klient-koppling eller få in det i min GUI. Den databaskoppling för användare/lösenord som jag senare planerade att inkludera hann jag inte skapa. Nästa gång borde jag fundera mer på vad jag är bra på och vad som skulle vara lämpligt att försöka sig på.
+Jag lyckades inte uppfylla projektets syfte. Jag trodde att det skulle vara lätt att göra om connection-programmet med en GUI men det var svårare än vad jag väntat. Jag lyckades inte skapa någon server/klient-koppling eller få in det i min GUI. Den databaskoppling för användare/lösenord som jag senare planerade att inkludera hann jag inte skapa. Dessa problem uppstådde på grund av min brist av egenskaper när det kommer till Java-programmering och att det projekt jag tog mig an var lite för svårt för mig. Nästa gång borde jag fundera mer på vad jag är bra på och vad som skulle vara lämpligt att försöka sig på.
 
 
 ## Sammanfattning
